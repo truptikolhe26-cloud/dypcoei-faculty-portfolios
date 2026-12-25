@@ -1,0 +1,6 @@
+{
+  "name": "DYPCOEI Faculty Portfolios",
+  "description": "Two professional multi-page academic portfolios for college faculty members at Dr. D. Y. Patil College of Engineering and Innovation, designed by DYPCOEI Incubation Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
